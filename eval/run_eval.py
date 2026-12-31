@@ -1,7 +1,7 @@
 """Compare self-healing pipeline vs. baseline RAG on the eval set.
 
 Baseline = retrieve -> generate -> return (no detection, no healing).
-Metrics: answered rate, groundedness rate, healing activations.
+Metrics: answered rate, groundedness rate, healing activations abcd
 
 Usage:  GROQ_API_KEY=... python -m eval.run_eval
 """
